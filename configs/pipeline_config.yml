@@ -1,0 +1,10 @@
+paths:
+  raw:
+    users: file:///home/dloc/DE_Project/data/raw/users_data.csv
+    cards: file:///home/dloc/DE_Project/data/raw/cards_data.csv
+    transactions: file:///home/dloc/DE_Project/data/raw/transactions_data.csv
+
+  bronze:
+    users: hdfs://localhost:9000/warehouse/bronze/users
+    cards: hdfs://localhost:9000/warehouse/bronze/cards
+    transactions: hdfs://localhost:9000/warehouse/bronze/transactions

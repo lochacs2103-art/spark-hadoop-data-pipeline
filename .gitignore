@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+airflow_venv/
+soda_venv/
+
+# Spark / logs
+*.log
+metastore_db/
+derby.log
+
+# Data files too large
+data/raw/
+*.csv
+*.json
+*.parquet
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
