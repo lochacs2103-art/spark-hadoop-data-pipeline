@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+airflow_venv/
+soda_venv/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+*.out
+
+# Spark / Hadoop temp
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Airflow runtime
+airflow.db
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# Data outputs / local generated files
+data/bronze/
+data/silver/
+data/gold/
+tmp/
+output/
+
+# Ignore accidental artifacts
+*.parquet
+*.crc
+
+# Optional: if you do not want to push raw csv
+# data/raw/
